@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Karthikballeda/My-Codes/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Karthikballeda/My-Codes/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Karthikballeda/My-Codes/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
@@ -71,5 +72,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Karthikballeda/My-Codes/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Karthikballeda/My-Codes/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
