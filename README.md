@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Karthikballeda/My-Codes/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
+| [0198-house-robber](https://github.com/Karthikballeda/My-Codes/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/0215-kth-largest-element-in-an-array) |
 ## Divide and Conquer
 |  |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/Karthikballeda/My-Codes/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->
