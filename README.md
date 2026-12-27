@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [3894-traffic-signal-color](https://github.com/Karthikballeda/My-Codes/tree/master/3894-traffic-signal-color) |
 ## Simulation
@@ -44,10 +45,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Karthikballeda/My-Codes/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
