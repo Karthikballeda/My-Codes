@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Karthikballeda/My-Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Karthikballeda/My-Codes/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Karthikballeda/My-Codes/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Karthikballeda/My-Codes/tree/master/3894-traffic-signal-color) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/Karthikballeda/My-Codes/tree/master/0198-house-robber) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Karthikballeda/My-Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Karthikballeda/My-Codes/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Karthikballeda/My-Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
