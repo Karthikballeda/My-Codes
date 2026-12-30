@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Karthikballeda/My-Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Karthikballeda/My-Codes/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Karthikballeda/My-Codes/tree/master/3884-first-matching-character-from-both-ends) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Karthikballeda/My-Codes/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/0215-kth-largest-element-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2295-replace-elements-in-an-array) |
 ## Union-Find
 |  |
@@ -86,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Karthikballeda/My-Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
