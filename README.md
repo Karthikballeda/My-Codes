@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
 | [3894-traffic-signal-color](https://github.com/Karthikballeda/My-Codes/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Karthikballeda/My-Codes/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Karthikballeda/My-Codes/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2295-replace-elements-in-an-array) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Karthikballeda/My-Codes/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -63,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Karthikballeda/My-Codes/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2295-replace-elements-in-an-array) |
 ## Union-Find
@@ -103,9 +107,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Karthikballeda/My-Codes/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Karthikballeda/My-Codes/tree/master/0278-first-bad-version) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
