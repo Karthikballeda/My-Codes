@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Karthikballeda/My-Codes/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Karthikballeda/My-Codes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
 | [0198-house-robber](https://github.com/Karthikballeda/My-Codes/tree/master/0198-house-robber) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Karthikballeda/My-Codes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Karthikballeda/My-Codes/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Karthikballeda/My-Codes/tree/master/3983-subsequence-after-one-replacement) |
