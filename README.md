@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikballeda/My-Codes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Karthikballeda/My-Codes/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Karthikballeda/My-Codes/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Karthikballeda/My-Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Karthikballeda/My-Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Karthikballeda/My-Codes/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Karthikballeda/My-Codes/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Karthikballeda/My-Codes/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Karthikballeda/My-Codes/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Karthikballeda/My-Codes/tree/master/2295-replace-elements-in-an-array) |
 ## Union-Find
